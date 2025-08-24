@@ -12,11 +12,10 @@ document.getElementById('login-btn').addEventListener('click', function(e){
     if(mobileNumberValueConverted === mobileNumber && pinNumberValueConverted === pinNumber ){
         window.location.href='./home.html'
     }
-    else if(mobileNumberValueConverted !== mobileNumber){
+    else if(mobileNumberValueConverted !== mobileNumber && mobileNumberValueConverted > 0){
         alert('Mobile Number No Matched')
-        // alert('Mobile Number or Pin No Matched')
     }
-    else if(pinNumberValueConverted !== pinNumber) {
+    else if(pinNumberValueConverted !== pinNumber && pinNumberValueConverted > 0) {
         alert('Pin Number No Matched')
     }
     else{
@@ -24,3 +23,4 @@ document.getElementById('login-btn').addEventListener('click', function(e){
     }
 
 })
+
